@@ -1,10 +1,10 @@
 ## What is this?
 
-This is a very simple implementation of a T3D module in C#. The `scripts` folder contains a C# solution and projects, I will explain this folder further down this README.
+This is the T3DSharp Framework files designed to be included via CMake
 
 ### Installation
 
-Using this branch - https://github.com/lukaspj/Torque3D/tree/feature/csharp-cmake-csproj-style 
+Using this branch - https://github.com/lukaspj/Torque3D/tree/feature/csharp-cmake
 
 1. Download the source 
 2. Copy BaseGame template into a "My Projects" 
@@ -16,13 +16,19 @@ Then the C# projects are all added to the solution.
 
 ## How does it work?
 
-In [my branch](https://github.com/lukaspj/Torque3D/tree/feature/csharp-cmake-csproj-style ) you can find three template C# projects in Engine/lib/t3dsharp:
+In this repo you can find three template C# projects:
 
 * T3DSharpGame - The entrypoint for the game, runs Torque3D and loads the C# types
 * T3DSharpFramework - An auto-generated C# layer to interface with T3D through the EngineAPI CInterface
 * T3DSharpGenerator - A generator that can generate the ConsoleObject class hierarchy and other console object definitions
 
 The C# project uses the Console to handle calls from the engine and EngineAPI for interacting with the engine.
+
+### What is the Console? 
+
+It's kindda vague what the Console in Torque3D actually _is_. It's a type-system but it can also lookup instances of objects and it might do other stuff as well..
+
+The crux of the matter is that the Console is one of the core components that makes TorqueScript work, and the C# implementation taps into this engine to communicate with the engine. Thus anything that is accessible in the console, should be accessible in C#.
 
 ### Do I need to figure out how to run the generator?
 
