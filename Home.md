@@ -1,5 +1,3 @@
-## What is this?
-
 This is the T3DSharp Framework files designed to be included via CMake
 
 ### Installation
