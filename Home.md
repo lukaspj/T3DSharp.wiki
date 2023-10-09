@@ -4,8 +4,8 @@ This is the T3DSharp Framework files designed to be included via CMake
 
 1. Download [the source](https://github.com/TorqueGameEngines/Torque3D)
 2. Make a new directory in the "My Projects" folder (name it as you please)
-3. Download https://github.com/lukaspj/T3DSharp and extract into "My Projects/BaseGame/game/data/T3DSharp"
-3. Download https://github.com/lukaspj/T3DSharp-CoinCollection and extract into "My Projects/BaseGame/game/data/CoinCollection" 
+3. Download https://github.com/lukaspj/T3DSharp and extract into "My Projects/<your-folder>/game/data/T3DSharp"
+3. Download https://github.com/lukaspj/T3DSharp-CoinCollection and extract into "My Projects/<your-folder>/game/data/CoinCollection" 
 4. CMake Configure (set `TORQUE_ENTRY_FUNCTION` to `CSharpEntryFunction`) 
 5. CMake Generate 
 
